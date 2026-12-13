@@ -1,0 +1,180 @@
+/* Beige paper, silver borders, and period system fonts. */
+:root {
+  color-scheme: light;
+  font-family: "Times New Roman", "ＭＳ Ｐ明朝", "MS PMincho", "MS Mincho", "Hiragino Mincho ProN", serif;
+  font-size: 16px;
+  color: #302d28;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 28px 14px 46px;
+  min-height: 100vh;
+  background: #d8ccb4 url("assets/paper.svg") repeat;
+  line-height: 1.85;
+}
+.page {
+  width: min(820px, 100%);
+  margin: 0 auto;
+  padding: 6px;
+  border: 6px ridge #c0c0c0;
+  background: #c9c9c5;
+  box-shadow: 3px 3px 0 #948e82;
+}
+.document {
+  display: flow-root;
+  padding: 22px 30px 25px;
+  border: 2px inset #deded8;
+  background: #f4eedf;
+  overflow-wrap: anywhere;
+}
+a { text-decoration: underline; text-underline-offset: 2px; }
+a:link { color: #000099; }
+a:visited { color: #660066; }
+a:hover { color: #733a33; background: #e8e0cc; }
+a:active { color: #993333; }
+a:focus-visible { outline: 2px dotted #555; outline-offset: 3px; }
+h1 {
+  margin: 15px 0 29px;
+  padding: 10px 9px;
+  border: 4px ridge #bdbdbd;
+  background: #d9d9d4;
+  color: #50463d;
+  font: bold 1.8rem/1.65 "Times New Roman", "ＭＳ 明朝", "MS Mincho", "Hiragino Mincho ProN", serif;
+  text-align: center;
+  letter-spacing: .08em;
+  text-shadow: 1px 1px 0 #fff;
+}
+h2 {
+  width: fit-content;
+  max-width: 100%;
+  margin: 30px 0 17px;
+  padding: 3px 15px;
+  border: 3px groove #b9b9b4;
+  background: #e3e0d6;
+  color: #574c42;
+  font: bold 1.15rem/1.75 "Times New Roman", "ＭＳ Ｐ明朝", "MS PMincho", "Hiragino Mincho ProN", serif;
+}
+hr {
+  clear: both;
+  height: 4px;
+  margin: 12px 0 24px;
+  border: 0;
+  border-top: 2px solid #989a95;
+  border-bottom: 2px solid #fffdf5;
+  background: #c0c0c0;
+}
+ul { margin: 16px 0 26px; padding-left: 27px; list-style-type: square; }
+li { margin: 0 0 13px; padding-left: 3px; }
+li::marker { color: #777269; }
+p { margin: 16px 0; }
+img, video { max-width: 100%; }
+.document > img {
+  display: block;
+  width: 225px;
+  height: auto;
+  margin: 4px auto 27px;
+  padding: 5px;
+  border: 6px ridge #bebebe;
+  background: #d3d3ce;
+}
+.page-index .document > ul {
+  padding: 19px 21px 11px 37px;
+  border: 3px groove #c2c2bb;
+  background: #f9f4e6;
+  font-size: 1rem;
+}
+.page-index .document > ul li { margin-bottom: 10px; }
+.page-index .document > ul li:first-child {
+  margin-bottom: 14px;
+  color: #5e483d;
+  font: bold 1.22rem/1.75 "Times New Roman", "ＭＳ 明朝", "MS Mincho", "Hiragino Mincho ProN", serif;
+}
+.link-table {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4px;
+  margin: 20px 0 24px;
+  padding: 4px;
+  border: 4px ridge #bfbfbf;
+  background: #c3c3bd;
+}
+.link-table p {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 9px 4px;
+  border: 3px outset #e3e3dc;
+  background: #e9e4d6;
+  text-align: center;
+  font: normal .94rem/1.7 "ＭＳ Ｐゴシック", "MS PGothic", Tahoma, sans-serif;
+}
+.gallery-link {
+  margin: 25px 0 12px;
+  padding: 17px 8px;
+  border: 1px dotted #99968c;
+  background: #ede6d4;
+  color: #5c5146;
+  text-align: center;
+  font: normal 1rem/1.8 "Times New Roman", "ＭＳ Ｐ明朝", "MS PMincho", "Hiragino Mincho ProN", serif;
+}
+.gallery-link a { display: inline-block; vertical-align: middle; margin: 0 12px 8px 0; }
+.preview {
+  display: block;
+  width: 215px;
+  height: auto;
+  padding: 4px;
+  border: 5px ridge #bdbdbd;
+  background: #d7d7d2;
+}
+.page-talk h2 { margin-top: 27px; }
+.page-talk ul { margin: 16px 0; }
+.page-talk li { margin-bottom: 0; }
+.page-paper li { margin-bottom: 24px; }
+.gallery-item { margin-bottom: 38px; }
+video {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 17px 0 9px;
+  border: 6px ridge #bfbfbf;
+  background: #000;
+}
+.caption {
+  margin-top: 5px;
+  font: normal .85rem/1.8 "ＭＳ Ｐゴシック", "MS PGothic", Tahoma, sans-serif;
+  color: #68645b;
+}
+.page-paper .document > p:last-child,
+.page-talk .document > p:last-child,
+.page-career .document > p:last-child,
+.page-gallery .document > p:last-child {
+  width: fit-content;
+  margin: 25px auto 5px;
+  padding: 3px 13px;
+  border: 3px outset #d9d9d3;
+  background: #e4dfd2;
+  text-align: center;
+  font: normal .94rem/1.8 "ＭＳ Ｐゴシック", "MS PGothic", Tahoma, sans-serif;
+}
+@media (max-width: 620px) {
+  body { padding: 12px 8px 25px; }
+  .page { padding: 4px; border-width: 4px; box-shadow: 2px 2px 0 #948e82; }
+  .document { padding: 14px 13px 18px; }
+  h1 { font-size: 1.5rem; letter-spacing: .04em; }
+  h2 { font-size: 1.05rem; padding: 3px 10px; }
+  .document > img { width: 190px; }
+  .page-index .document > ul { padding: 15px 11px 9px 26px; }
+  .page-index .document > ul li:first-child { font-size: 1.13rem; }
+  .link-table { grid-template-columns: 1fr; }
+  .link-table p { padding: 8px; }
+  .gallery-link { font-size: .94rem; }
+  .gallery-link a { display: block; width: fit-content; margin: 0 auto 10px; }
+}
+@media print {
+  body { padding: 0; background: white; }
+  .page { width: 100%; margin: 0; padding: 0; border: 0; background: white; box-shadow: none; }
+  .document { padding: 0; border: 0; background: white; }
+  h1 { text-shadow: none; }
+}
